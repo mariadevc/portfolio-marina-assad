@@ -437,3 +437,19 @@ nav{
     z-index:1;
 }
 
+.developer{
+    margin-top:18px;
+    font-size:.9rem;
+    color:rgba(255,255,255,.7);
+}
+
+.developer a{
+    color:rgba(255,255,255,.7);
+    font-weight:600;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.developer a:hover{
+    color:white;
+}
